@@ -1,0 +1,19 @@
+{
+  "name": "chatter",
+  "version": "1.0.0",
+  "description": "XMTP v3 proof-of-concept chat app",
+  "type": "module",
+  "main": "chat.js",
+  "scripts": {
+    "start": "node chat.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@xmtp/node-sdk": "^4.2.4",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0"
+  }
+}
